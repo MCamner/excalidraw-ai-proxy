@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Node.js 20 or later
+- Node.js 20.19+ or 22.12+
 - npm
 - Yarn 1.x for Excalidraw OSS
 - an OpenAI API key

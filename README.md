@@ -92,7 +92,7 @@ when the choice matters. Available modes are listed in
 
 ## Quick start
 
-Requirements: Node.js 20 or later, npm, an OpenAI API key, and a local
+Requirements: Node.js 20.19+ or 22.12+, npm, an OpenAI API key, and a local
 Excalidraw OSS checkout.
 
 Clone and install Excalidraw OSS in a separate directory:
