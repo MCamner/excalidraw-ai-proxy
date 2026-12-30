@@ -16,7 +16,7 @@
   },
   "homepage": "https://github.com/MCamner/excalidraw-ai-proxy#readme",
   "engines": {
-    "node": ">=20"
+    "node": "^20.19.0 || >=22.12.0"
   },
   "type": "module",
   "files": [
@@ -41,7 +41,7 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "jsdom": "^26.1.0",
+    "jsdom": "~27.0.1",
     "mermaid": "^11.16.1",
     "openai": "^4.77.0"
   }
