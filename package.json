@@ -1,6 +1,6 @@
 {
   "name": "@mcamner/excalidraw-ai-proxy",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Local server-side proxy for Excalidraw OSS AI features.",
   "publishConfig": {
     "access": "restricted",
